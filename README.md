@@ -67,7 +67,6 @@ Harga penawaran mobil bekas di Indonesia sangat bervariasi antar-*listing* karen
 │   └── used_car.csv                                         # Dataset utama (609 listing mobil bekas)
 ├── Notebook/
 │   ├── Prediksi_Harga_Mobil_Bekas_Regresi.ipynb             # Notebook pengerjaan awal
-│   └── Prediksi_Harga_Mobil_Bekas_Regresi_Revisi.ipynb      # Notebook utama (versi revisi lengkap CRISP-DM)
 └── README.md                                                # Dokumentasi proyek
 ```
 
